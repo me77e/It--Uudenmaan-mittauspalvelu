@@ -16,7 +16,7 @@
     <a href="index.html">Etusivu</a>
     <a href="index.html#palvelut">Palvelut</a>
     <a href="index.html#referenssit">Referenssit</a>
-    <a href="yhteystiedot.html" class="active">Yhteystiedot</a>
+    <a href="yhteystiedot.html" class="active" aria-current="page">Yhteystiedot</a>
   </nav>
 </header>
 <main class="contact-main">
@@ -71,9 +71,10 @@
         </div>
         <form class="contact-form" action="send-mail.php" method="post">
       <h2>Ota yhteyttä</h2>
+      <p class="form-notice">* Pakollinen kenttä</p>
       <div class="field-grid">
         <label>
-          Nimi
+          Nimi *
           <input name="name" required>
         </label>
         <label>
@@ -81,16 +82,16 @@
           <input name="company">
         </label>
         <label>
-          Sähköposti
+          Sähköposti *
           <input name="email" type="email" required>
         </label>
         <label>
-          Puhelin
+          Puhelin (valinnainen)
           <input name="phone" type="tel">
         </label>
       </div>
       <label>
-        Viesti
+        Viesti *
         <textarea
           name="message"
           required
