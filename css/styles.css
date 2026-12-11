@@ -78,7 +78,7 @@
 
 .site-header a.active {
   color: white;
-  background: #0b9fa0;
+  background: #087f80;
 }
 
 .hero {
@@ -105,7 +105,7 @@
 .hero h1 span:last-child,
 .services-intro h2,
 .references h2 {
-  color: #0b9fa0;
+  color: #087f80;
 }
 
 .hero > p {
@@ -190,7 +190,7 @@
   align-items: center;
   gap: 20px;
   padding: 56px 24px;
-  border-top: 4px solid #0b9fa0;
+  border-top: 4px solid #087f80;
   font-family: "Inter", sans-serif;
   font-weight: 400;
 }
@@ -358,7 +358,7 @@
 
 .areas > div span {
   padding: 3px 12px;
-  border: 1px solid #0b9fa0;
+  border: 1px solid #087f80;
   border-radius: 99px;
   color: #1c2b36;
   font-size: 14px;
@@ -428,7 +428,7 @@
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #0b9fa0;
+  border-color: #087f80;
   box-shadow: 0 0 0 2px rgb(11 159 160 / 20%);
 }
 
@@ -445,7 +445,7 @@
   width: 20px;
   height: 20px;
   flex: none;
-  accent-color: #0b9fa0;
+  accent-color: #087f80;
 }
 
 .submit {
@@ -454,7 +454,7 @@
   padding: 12px 28px;
   border-radius: 99px;
   color: white;
-  background: #0b9fa0;
+  background: #087f80;
   font-family: "IBM Plex Sans", sans-serif;
   font-weight: 600;
   cursor: pointer;
