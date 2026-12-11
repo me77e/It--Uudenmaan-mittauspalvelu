@@ -39,16 +39,6 @@ $message = field('message');
 if (field('website') !== '') {
     respond(false, 'Viestin lähettäminen estettiin.', 400);
 }
-// Lähetysmäärien rajoittaminen
-session_start();
-
-$now = time();
-$lastSubmission = $_SESSION['last_submission'] ?? 0;
-
-if ($now - $lastSubmission < 60) {
-    respond(false, 'Odota hetki ennen uuden viestin lähettämistä.', 429);
-}
-
 // Tarkistetaan pakolliset kentät
 if ($name === '' || $email === '' || $message === '') {
     respond(false, 'Täytä kaikki pakolliset kentät.', 400);
@@ -117,7 +107,6 @@ try {
 
     // Lähetetään viesti
     $mail->send();
-    $_SESSION['last_submission'] = time();
     
     respond(true, 'Kiitos yhteydenotostasi! Viestisi on lähetetty.');
 
