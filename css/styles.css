@@ -93,10 +93,6 @@
   cursor: pointer;
 }
 
-.site-header a:nth-child(3) {
-  display: none;
-}
-
 .site-header a.active {
   color: white;
   background: #087f80;
@@ -578,17 +574,13 @@
 
   .site-header nav {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 4px;
   }
 
   .site-header a {
     min-height: 44px;
     padding: 10px 8px;
-  }
-
-  .site-header a:nth-child(3) {
-    display: block;
   }
 
   .hero {
